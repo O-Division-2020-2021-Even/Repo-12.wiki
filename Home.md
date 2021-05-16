@@ -11,3 +11,24 @@
 |4|What should be the Size of Machine?|Dimensions : 1.5 m X 1.5 m X 1.5 m|Constraint|
 |5|Does the machine should draw multiple pattern|Yes|Objective|
 |6|What should be maximum price of machine|4000|Constraint|
+
+### 1.2 basic survey and requirements
+     Table 2: observation from a literature survey
+|sl.No|observation from surveys |requirements|
+|-----|-------------------------|------------|
+|1|Weight of machine| It should light weight and should be easy to carry|
+|2|cost of machine|Machine should be built with minimum budget|
+|3|Accuracy|Motion of machine should be accurate|
+|4|No of patterns|Machine should be able to draw 8-10 patterns per minutes|
+
+### 1.3 Identifying Client's Objectives
+   Table 3: prepare a list of design objectives
+|Sl.No| Objectives|
+|-----|-----------|
+|1.|Machine should be semi-automatic|
+|2.|Machine should draw on sticky paper|
+|3.|Machine should be light weight and portable
+|4.|Machine should be able to draw 8-10 petterns per minute|
+|5.|Machine should draw multiple patterns|
+### Problem definition version 1.1
+ Design a semiautomatic pattern drwaing bot,which is able to draw multiple patterns on sticky paper,it should light weight and portable
