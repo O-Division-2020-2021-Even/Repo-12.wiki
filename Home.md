@@ -31,4 +31,4 @@
 |4.|Machine should be able to draw 8-10 patterns per minute|
 |5.|Machine should draw multiple patterns|
 ### Problem definition version 1.1
- Design a semiautomatic pattern drwaing bot,which is able to draw multiple patterns on sticky paper,it should light weight and portable
+ Design a semiautomatic pattern drawing bot,which is able to draw multiple patterns on sticky paper,it should light weight and portable
