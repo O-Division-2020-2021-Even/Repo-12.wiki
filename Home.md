@@ -32,3 +32,11 @@
 |5.|Machine should draw multiple patterns|
 ### Problem definition version 1.1
  Design a semiautomatic pattern drawing bot,which is able to draw multiple patterns on sticky paper,it should light weight and portable
+
+## Identify constraints
+  Table 4:Identifies Constraints
+|Sl.No| constraints|
+|-----|------------|
+|1.|Cost of machine should be less than 4000rs.|
+|2.|dimensions 4 cubic feet|
+|3.|Machine should weigh less|
