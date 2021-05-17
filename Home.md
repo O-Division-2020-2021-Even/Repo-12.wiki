@@ -30,7 +30,7 @@
 |1.|Machine should be semi-automatic|
 |2.|Machine should draw on sticky paper|
 |3.|Machine should be light weight and portable
-|4.|Machine should be able to draw 8-10 patterns per minute|
+|4.|Machine should be able to draw 2 patterns per minute|
 |5.|Machine should draw multiple patterns|
 ### Problem definition version 1.1
  Design a semiautomatic pattern drawing bot,which is able to draw multiple patterns on sticky paper,it should light weight and portable
@@ -53,5 +53,7 @@
           Table 5: Identified Functions
 |Sl.no| Functions|
 |-----|----------|
-|1.|It|
+|1.|It should be able to draw 2 patterns per minute|
+|2.|.      |
+|3.|.      |
 
