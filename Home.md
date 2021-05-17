@@ -33,7 +33,7 @@
 |4.|Machine should be able to draw 2 patterns per minute|
 |5.|Machine should draw multiple patterns|
 ### Problem definition version 1.1
- Design a semiautomatic pattern drawing bot,which is able to draw multiple patterns on sticky paper,it should light weight and portable
+ Design a semiautomatic pattern drawing bot,which is able to draw multiple patterns on sticky paper,it should be light weight and portable
 
 ## Identify constraints
 
@@ -45,7 +45,7 @@
 |3.|Machine should weigh less|
 
 ### Problem definition version 1.2
- Design a semiautomatic pattern drawing bot,which is able to draw multiple patterns on sticky paper,it should light weight and portable. Cost of machine should not exceed 4000Rs. It should be about 4 cubic feet. And it should weigh less.
+ Design a semiautomatic pattern drawing bot,which is able to draw multiple patterns on sticky paper,it should be light weight and portable. Cost of machine should not exceed 4000Rs. It should be about 4 cubic feet. And it should weigh less.
 
 ## Establish Functions
  Step 1: Prepare a list of design functions
@@ -54,6 +54,9 @@
 |Sl.no| Functions|
 |-----|----------|
 |1.|It should be able to draw 2 patterns per minute|
-|2.|.      |
-|3.|.      |
+|2.|Indicate that process has been completed to the user|
+|3.|It should hold the paper|
+
+### Problem definition version 1.3
+ Design a semiautomatic pattern drawing bot,which is able to draw multiple patterns on sticky paper,it should be light weight and portable. Cost of machine should not exceed 4000Rs. It should be about 4 cubic feet. And it should weigh less. The machine should old paper and it machine should be able to draw two patterns per minute and should indicate the user after the pattern has been drawn.
 
