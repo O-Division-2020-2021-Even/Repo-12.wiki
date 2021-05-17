@@ -40,3 +40,6 @@
 |1.|Cost of machine should be less than 4000rs.|
 |2.|dimensions 4 cubic feet|
 |3.|Machine should weigh less|
+
+### Problem definition version 1.2
+ Design a semiautomatic pattern drawing bot,which is able to draw multiple patterns on sticky paper,it should light weight and portable. Cost of machine should not exceed 4000Rs. It should be about 4 cubic feet. And it should weigh less.
