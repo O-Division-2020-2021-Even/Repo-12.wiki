@@ -2,7 +2,8 @@
 ## Need statement:
  In an art and craft supply store, there is a need for a machine that can draw different shapes or pattern.
 ## 1.1 Questions and answer
-   Table 1.1 question and answer
+
+     Table 1 Question and answer
 |Sl.no|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
 |1|Should the machine be automatic or manual?|The Machine should be automatic|Objective|
@@ -12,8 +13,8 @@
 |5|Does the machine should draw multiple pattern|Yes|Objective|
 |6|What should be maximum price of machine|4000|Constraint|
 
-### 1.2 basic survey and requirements
-     Table 2: observation from a literature survey
+### 1.2 Basic survey and requirements
+     Table 2: Observation from a literature survey
 |sl.No|observation from surveys |requirements|
 |-----|-------------------------|------------|
 |1|Weight of machine| It should light weight and should be easy to carry|
@@ -22,7 +23,8 @@
 |4|No of patterns|Machine should be able to draw 8-10 patterns per minutes|
 
 ### 1.3 Identifying Client's Objectives
-   Table 3: prepare a list of design objectives
+
+     Table 3: Prepare a list of design objectives
 |Sl.No| Objectives|
 |-----|-----------|
 |1.|Machine should be semi-automatic|
@@ -34,8 +36,9 @@
  Design a semiautomatic pattern drawing bot,which is able to draw multiple patterns on sticky paper,it should light weight and portable
 
 ## Identify constraints
-  Table 4:Identifies Constraints
-|Sl.No| constraints|
+
+     Table 4:Identifies Constraints
+|Sl.No| Constraints|
 |-----|------------|
 |1.|Cost of machine should be less than 4000rs.|
 |2.|dimensions 4 cubic feet|
@@ -43,3 +46,12 @@
 
 ### Problem definition version 1.2
  Design a semiautomatic pattern drawing bot,which is able to draw multiple patterns on sticky paper,it should light weight and portable. Cost of machine should not exceed 4000Rs. It should be about 4 cubic feet. And it should weigh less.
+
+## Establish Functions
+ Step 1: Prepare a list of design functions
+
+          Table 5: Identified Functions
+|Sl.no| Functions|
+|-----|----------|
+|1.|It|
+
