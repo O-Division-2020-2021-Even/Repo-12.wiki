@@ -5,6 +5,6 @@ In an art and craft supply store ,there is need for a a machine which can draw m
 |Sl.no|Electrical components|  Mechanical components|Mechanism/working Principle Identified|Links|
 |-----|-------------|------------|--------------------------------------|-----|
 |1.||||https://youtu.be/rsgMDhodtPg|
-|2.|||||
+|2.||||https://www.instructables.com/Trash-Built-BT-Line-Drawing-Bot-Detailed-Maths-My-/|
 |3.|||||
 |4.|||||
