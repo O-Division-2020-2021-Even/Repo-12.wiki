@@ -7,7 +7,7 @@
 |Sl.no|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
 |1|Should the machine be automatic or manual?|The Machine should be automatic|Objective|
-|2|On which material pattern should be drawn|Stickey papers|Objective|
+|2|On which material pattern should be drawn|Sticky papers|Objective|
 |3|The Machine should be semiautomatic|Less than 3kg|Constraint|
 |4|What should be the Size of Machine?|Dimensions : 1ft X 1ft X 1ft|Constraint|
 |5|Does the machine should draw multiple pattern|Yes|Objective|
