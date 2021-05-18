@@ -2,9 +2,9 @@
 ## Need Statement
 In an art and craft supply store ,there is need for a a machine which can draw multiple drawing or patterns
 
-|Sl.no|Electrical components|  Mechanical components|Mechanism/working Principle Identified|Links|
-|-----|-------------|------------|--------------------------------------|-----|
-|1.|||||
-|2.|||||
-|3.|||||
-|4.|||||
+|Sl.no|Project Name|Electrical components|  Mechanical components|Mechanism/working Principle Identified|Links|
+|-----|------------|---------------------|-----------------------|--------------------------------------|-----|
+|1.|Open Source Turtle Robot|Turtle Robot Board Kit,Adafruit ItsyBitsy Microconroller (M4 recommended),USB micro cable||||
+|2.||||||
+|3.||||||
+|4.||||||
