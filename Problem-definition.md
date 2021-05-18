@@ -41,7 +41,7 @@
 |Sl.No| Constraints|
 |-----|------------|
 |1.|Cost of machine should be less than 4000rs.|
-|2.|dimensions 3 cubic meter|
+|2.|dimensions 3 cubic ft|
 |3.|Machine should weigh less|
 
 ### Problem definition version 1.2
