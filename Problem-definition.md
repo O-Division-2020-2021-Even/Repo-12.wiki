@@ -58,5 +58,5 @@
 |3.|It should hold the paper|
 
 ### Problem definition version 1.3
- Design a semiautomatic pattern drawing bot,which is able to draw multiple patterns on sticky paper,it should be light weight and portable. Cost of machine should not exceed 4000Rs. It should be about 3 cubic meter. And it should weigh less. The machine should old paper and it machine should be able to draw two patterns per minute and should indicate the user after the pattern has been drawn.
+ Design a semiautomatic pattern drawing bot,which is able to draw multiple patterns on sticky paper,it should be light weight and portable. Cost of machine should not exceed 4000Rs. It should be about 3 cubic meter. And it should weigh less. The machine should hold paper and it machine should be able to draw two patterns per minute and should indicate the user after the pattern has been drawn.
 
