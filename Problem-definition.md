@@ -20,7 +20,7 @@
 |1|Weight of machine| It should light weight and should be easy to carry|
 |2|cost of machine|Machine should be built with minimum budget|
 |3|Accuracy|Motion of machine should be accurate|
-|4|No of patterns|Machine should be able to draw 2 patterns per minutes|
+|4|No of patterns|Machine should be able to draw 2-4 patterns per minutes|
 
 ### 1.3 Identifying Client's Objectives
 
