@@ -6,4 +6,4 @@
 |2.|Semi-automatic|8|
 |3.|Should draw on stickey paper|7|
 |4.|Cost of Bot|6|
-|5.|Easy to handel|5| 
+|5.|Easy to handle|5| 
