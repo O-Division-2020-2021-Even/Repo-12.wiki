@@ -7,3 +7,6 @@
 |3.|Should draw on stickey paper|7|
 |4.|Cost of Bot|6|
 |5.|Easy to handle|5| 
+
+## 4.2 Pugh chart
+|Sl.no|Weight|C.1|C.2|C.3|C.4|
