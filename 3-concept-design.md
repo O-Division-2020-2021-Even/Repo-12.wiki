@@ -20,7 +20,8 @@
 
 
 ## 2.3Function clustering
-![Untitled](https://user-images.githubusercontent.com/83648937/121139320-3eb93580-c856-11eb-88be-069c422fde9d.png)
+![function clustering png](https://user-images.githubusercontent.com/83648937/122969588-71ad0e80-d3aa-11eb-8026-1504f34210eb.png)
+
 ## 2.4 sub-system identified
  1.Interferance unit
 
