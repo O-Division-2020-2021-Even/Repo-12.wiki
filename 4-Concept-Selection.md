@@ -44,4 +44,12 @@
 |||Cost of Bot|-6|cost of bot is little high|
 |||Easy to handle|-5|bot is big and not able to handel easily|
 
+## 4.4 Selected Concept
 
+
+## 4.5 Details of Concept 1
+|Sl no|Sub functions|Means|
+|1.|||
+|2.|||
+|3.|||
+|4.|||
