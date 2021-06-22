@@ -45,7 +45,7 @@
 |||Easy to handle|-5|bot is big and not able to handel easily|
 
 ## 4.4 Selected Concept
-
+![IMG_20210603_134517](https://user-images.githubusercontent.com/83648937/121141473-9bb5eb00-c858-11eb-99f5-f586ca775630.jpg)
 
 ## 4.5 Details of Concept 1
 |Sl no|Sub functions|Means|
