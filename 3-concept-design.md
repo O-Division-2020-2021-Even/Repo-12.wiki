@@ -16,7 +16,8 @@
 
 
 ## 2.2 Function tree
-![engg expo](https://user-images.githubusercontent.com/83648937/121080442-0df6e300-c7f9-11eb-93c6-3d0f4661ec0c.png)
+![function tree](https://user-images.githubusercontent.com/83648937/122967750-6bb62e00-d3a8-11eb-957c-4c0c54dc8f60.png)
+
 
 ## 2.3Function clustering
 ![Untitled](https://user-images.githubusercontent.com/83648937/121139320-3eb93580-c856-11eb-88be-069c422fde9d.png)
