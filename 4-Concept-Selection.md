@@ -49,7 +49,8 @@
 
 ## 4.5 Details of Concept 1
 |Sl no|Sub functions|Means|
-|1.|||
-|2.|||
-|3.|||
-|4.|||
+|-----|-------------|-----|
+|1.|Paper handling unit||
+|2.|Pen handling unit||
+|3.|Interferance unit||
+|4.|drawing pattern||
