@@ -50,8 +50,8 @@
 ## 4.5 Details of Concept 1
 |Sl no|Sub functions|Means|
 |-----|-------------|-----|
-|1.|Paper handling unit||
-|2.|Pen handling unit||
-|3.|Interferance unit||
-|4.|drawing pattern||
-|5.|Commands for user|Push buttons|
+|1.|sensing the paper| proximity sensor|
+|2.|holding the pen|pen collar|
+|3.|motion of pen|SG90 servo motor|
+|4.|drawing pattern| stepper motor|
+|5.|Commands for user|through code|
