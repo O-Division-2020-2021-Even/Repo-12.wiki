@@ -10,7 +10,8 @@
 
 |Sl.no|Parts Name|Material with which the part is made up of|Description about part|Quantity required|
 |-----|----------|------------------------------------------|----------------------|-----------------|
-|1|
+|1|IR sensor|-|To sense the paper|1|
+|1|Cardboard|-|Helps in handling paper and drawing patterns|1|
 
 ### INTEFERANCE UNIT
 
