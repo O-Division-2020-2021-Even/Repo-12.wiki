@@ -54,13 +54,15 @@
                                                            fig 3. conceptual design 3
 ## 2.6.4 concept 4
 ![3251a4d4-1ff7-49df-9fb4-6663cf3c5413](https://user-images.githubusercontent.com/83648937/122896717-fa09c000-d366-11eb-9205-f6f8db0dba8e.jpg)
+                                                       
+                                                             fig 4. conceptual design 4
 
 # Product architecture
 
   ![function clustering png](https://user-images.githubusercontent.com/83648937/122969588-71ad0e80-d3aa-11eb-8026-1504f34210eb.png)
+           
 
-
-## subsystem list
+## subsystem list                                      
 
 
 1.Paper handling unit
@@ -70,7 +72,7 @@
 3.Interferance unit
 
 4.Drawing unit
-                                                     fig 4. conceptual design 4
+                                                    
 
 
 
